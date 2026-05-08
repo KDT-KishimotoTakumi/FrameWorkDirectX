@@ -1,0 +1,9 @@
+﻿  App.cpp
+E:\3年\３年授業内容\3Dプログラム\FrameWorkDirectX1\FrameWorkDirectX1\App.cpp(797,63): error C2440: '=': 'Microsoft::WRL::ComPtr<ID3D12Resource>' から 'ID3D12Resource *' に変換できません。
+      E:\3年\３年授業内容\3Dプログラム\FrameWorkDirectX1\FrameWorkDirectX1\App.cpp(797,63):
+      この変換を実行可能なユーザー定義変換演算子がないか、または演算子を呼び出せません。
+  
+E:\3年\３年授業内容\3Dプログラム\FrameWorkDirectX1\FrameWorkDirectX1\App.cpp(822,63): error C2440: '=': 'Microsoft::WRL::ComPtr<ID3D12Resource>' から 'ID3D12Resource *' に変換できません。
+      E:\3年\３年授業内容\3Dプログラム\FrameWorkDirectX1\FrameWorkDirectX1\App.cpp(822,63):
+      この変換を実行可能なユーザー定義変換演算子がないか、または演算子を呼び出せません。
+  
